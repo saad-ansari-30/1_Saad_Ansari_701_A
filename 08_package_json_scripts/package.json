@@ -1,0 +1,13 @@
+{
+  "name": "08_package_json_scripts",
+  "version": "1.0.0",
+  "description": "Assignment 1 - Problem 8",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "hello": "node hello.js",
+    "info": "node info.js",
+    "clean": "node clean.js"
+  }
+}

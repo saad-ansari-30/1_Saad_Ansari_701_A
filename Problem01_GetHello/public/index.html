@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AJAX Example</title>
+</head>
+
+<body>
+
+<h2>NodeJS AJAX Demo</h2>
+
+<button onclick="loadData()">Click Here</button>
+
+<p id="result"></p>
+
+<script>
+
+function loadData(){
+
+fetch("/gethello")
+.then(response=>response.text())
+.then(data=>{
+document.getElementById("result").innerHTML=data;
+});
+
+}
+
+</script>
+
+</body>
+
+</html>

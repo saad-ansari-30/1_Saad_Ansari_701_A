@@ -1,0 +1,11 @@
+{
+  "name": "mycalculator-saad123",
+  "version": "1.0.0",
+  "description": "Simple Calculator Package",
+  "main": "index.js",
+  "author": "Saad Ansari",
+  "license": "ISC",
+  "dependencies": {
+    "mycalculator-saad123": "^1.0.0"
+  }
+}

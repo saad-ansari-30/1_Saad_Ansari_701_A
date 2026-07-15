@@ -1,0 +1,8 @@
+{
+  "name": "06_promisify_unlink",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}

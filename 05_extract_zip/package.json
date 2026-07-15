@@ -1,0 +1,11 @@
+{
+  "name": "05_extract_zip",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1"
+  }
+}
